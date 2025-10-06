@@ -94,7 +94,7 @@
   <div id="floating-initials"></div>
 
   <div class="container">
-    <h1>Hi Nomuunzul & Uno, let's plan our next date! ❤️</h1>
+    <h1>OUR MOVIE NIGHT BBY! ❤️</h1>
     <h3>Pick a date and time (Vancouver time)</h3>
     <input type="date" id="datePicker">
     <input type="time" id="timePicker">
@@ -114,7 +114,7 @@
   </div>
 
   <script>
-    const defaultMovies = ["La La Land", "The Notebook", "Pride & Prejudice", "About Time", "The Vow"];
+    const defaultMovies = ["La La Land", "The Notebook", "Pride & Prejudice", "About Time", "The Vow" , "The Sandman"];
 
     function populateMovieList() {
       const movieList = document.getElementById('movieList');
@@ -169,7 +169,7 @@
       const seoulFormatted = new Intl.DateTimeFormat('en-US', seoulOptions).format(vancouverDateTime);
 
       document.getElementById('inviteMessage').innerText =
-        `Hey Nomuunzul, our next date is on ${vanFormatted} (Vancouver time), which is ${seoulFormatted} (Seoul time). Let's watch "${movie}" together! ❤️ - Uno`;
+        `HAI BBY, our next date is on ${vanFormatted} (Vancouver time), which is ${seoulFormatted} (Seoul time). Let's watch "${movie}" together! ❤️ - Uno`;
     }
 
     function createFloatingElements(containerId, contentArray, className) {
